@@ -42,8 +42,4 @@ I also led **SignText**, a Raspberry Pi sign-language translation prototype usin
 
 <div align="center">
 
-**Spanish · English · French · Italian · learning Portuguese**
-
-*Build with care. Stay curious. Keep going.*
-
 </div>
