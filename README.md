@@ -24,7 +24,7 @@ I enjoy turning an idea into something you can actually use, then testing the de
 | :--- | :--- | :--- |
 | **[QuitKind](https://github.com/rdschrs/quitkind)** 🌱 | A habit-support MVP with private friend circles, check-ins, daily quests and craving-support flows. I built the web/mobile clients and API. | React · React Native · TypeScript · FastAPI · SQLAlchemy |
 | **[EngE-AI](https://github.com/ubc/tlef-engeai)** 🎓 | I contribute to UBC's course-aware AI learning platform: grounded writing feedback, Canvas workflows, staff review and evaluation tooling. | TypeScript · Node.js · Express · MongoDB · Qdrant |
-| **[UBC Connect](https://github.com/rdschrs/ubc_connect2.1)** 🗓️ | A campus event-discovery backend with authentication, scheduled aggregation and relational persistence. | Python · FastAPI · PostgreSQL · SQLAlchemy |
+| **[UBC Connect](https://github.com/rdschrs/ubc_connect2.1)** 🗓️ | A campus event-discovery prototype with a Next.js interface, FastAPI backend and pgvector semantic search. | TypeScript · Next.js · Python · FastAPI · PostgreSQL |
 
 I also led **SignText**, a Raspberry Pi sign-language translation prototype using TensorFlow, OpenCV and MediaPipe.
 
